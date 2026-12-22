@@ -1,0 +1,6 @@
+{
+  "name": "KORA Home — Zigbee Akıllı Ev Kontrol Paneli",
+  "description": "Zigbee altyapılı Home Assistant sistemleri için düşük gecikmeli, yerel ağ destekli, sesli yapay zeka asistanlı ve kapsamlı raporlamalı akıllı ev kontrol paneli.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

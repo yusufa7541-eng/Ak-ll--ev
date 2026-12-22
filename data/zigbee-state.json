@@ -1,0 +1,714 @@
+{
+  "brandName": "KORA Home",
+  "homeName": "Merkez Konut · Yerel Ağ",
+  "rooms": [
+    {
+      "id": "salon",
+      "name": "Salon",
+      "floor": "Zemin Kat",
+      "areaSqm": 38,
+      "currentTemp": 22.4,
+      "targetTemp": 22.5,
+      "humidity": 45
+    },
+    {
+      "id": "mutfak",
+      "name": "Mutfak",
+      "floor": "Zemin Kat",
+      "areaSqm": 19,
+      "currentTemp": 23.1,
+      "targetTemp": 22,
+      "humidity": 51
+    },
+    {
+      "id": "yatak_odasi",
+      "name": "Yatak Odası",
+      "floor": "1. Kat",
+      "areaSqm": 24,
+      "currentTemp": 20.8,
+      "targetTemp": 20.5,
+      "humidity": 44
+    },
+    {
+      "id": "calisma_odasi",
+      "name": "Çalışma Odası",
+      "floor": "1. Kat",
+      "areaSqm": 16,
+      "currentTemp": 21.9,
+      "targetTemp": 22,
+      "humidity": 43
+    },
+    {
+      "id": "banyo",
+      "name": "Banyo",
+      "floor": "1. Kat",
+      "areaSqm": 9,
+      "currentTemp": 24,
+      "targetTemp": 24,
+      "humidity": 62
+    },
+    {
+      "id": "antre",
+      "name": "Antre & Giriş",
+      "floor": "Zemin Kat",
+      "areaSqm": 11,
+      "currentTemp": 21.2,
+      "targetTemp": 21,
+      "humidity": 46
+    }
+  ],
+  "devices": [
+    {
+      "id": "dev_salon_tavan",
+      "name": "Salon Ana Aydınlatma",
+      "roomId": "salon",
+      "category": "lighting",
+      "manufacturer": "Philips Hue",
+      "model": "LTA009 Zigbee 3.0",
+      "ieeeAddress": "0x0017880109a41b2c",
+      "lqi": 246,
+      "isOn": false,
+      "pinned": true,
+      "brightness": 78,
+      "colorTemp": 3200,
+      "powerWatts": 0,
+      "todayKwh": 0.42,
+      "lastUpdated": "2026-11-27T21:13:40.169Z"
+    },
+    {
+      "id": "dev_salon_ambi",
+      "name": "TV Ünitesi LED Şerit",
+      "roomId": "salon",
+      "category": "lighting",
+      "manufacturer": "Aqara",
+      "model": "LED Strip T1",
+      "ieeeAddress": "0x54ef4410006b219a",
+      "lqi": 238,
+      "isOn": true,
+      "pinned": true,
+      "brightness": 20,
+      "colorTemp": 2700,
+      "powerWatts": 5,
+      "todayKwh": 0.19,
+      "lastUpdated": "2026-11-27T21:13:40.169Z"
+    },
+    {
+      "id": "dev_salon_termostat",
+      "name": "Salon Termostatik Vana",
+      "roomId": "salon",
+      "category": "climate",
+      "manufacturer": "Bosch Smart Home",
+      "model": "BTH-RA Zigbee",
+      "ieeeAddress": "0x00158d0007c11820",
+      "lqi": 242,
+      "battery": 88,
+      "isOn": true,
+      "pinned": true,
+      "currentTemp": 22.4,
+      "targetTemp": 22.5,
+      "humidity": 45,
+      "hvacMode": "heat",
+      "powerWatts": 185,
+      "todayKwh": 2.85,
+      "lastUpdated": "2026-11-27T21:13:39.298Z"
+    },
+    {
+      "id": "dev_salon_perde",
+      "name": "Salon Motorlu Perde",
+      "roomId": "salon",
+      "category": "covers",
+      "manufacturer": "Aqara",
+      "model": "Curtain Driver E1",
+      "ieeeAddress": "0x54ef4410008d3011",
+      "lqi": 229,
+      "battery": 76,
+      "isOn": false,
+      "pinned": false,
+      "position": 0,
+      "powerWatts": 0,
+      "todayKwh": 0.04,
+      "lastUpdated": "2026-11-27T21:13:40.169Z"
+    },
+    {
+      "id": "dev_salon_tv_priz",
+      "name": "Medya & TV Akıllı Priz",
+      "roomId": "salon",
+      "category": "power",
+      "manufacturer": "Sonoff",
+      "model": "S26R2ZB Enerji Ölçerli",
+      "ieeeAddress": "0x00124b0024c9e110",
+      "lqi": 251,
+      "isOn": true,
+      "pinned": false,
+      "powerWatts": 118,
+      "todayKwh": 1.45,
+      "lastUpdated": "2026-11-27T21:13:40.169Z"
+    },
+    {
+      "id": "dev_mutfak_spot",
+      "name": "Mutfak Tezgah Spotları",
+      "roomId": "mutfak",
+      "category": "lighting",
+      "manufacturer": "Philips Hue",
+      "model": "Centura Spot ZB",
+      "ieeeAddress": "0x001788010b190441",
+      "lqi": 234,
+      "isOn": false,
+      "pinned": false,
+      "brightness": 90,
+      "colorTemp": 4000,
+      "powerWatts": 0,
+      "todayKwh": 0.31,
+      "lastUpdated": "2026-11-27T21:13:39.298Z"
+    },
+    {
+      "id": "dev_mutfak_priz",
+      "name": "Kahve & Tezgah Prizi",
+      "roomId": "mutfak",
+      "category": "power",
+      "manufacturer": "Aqara",
+      "model": "Smart Plug EU",
+      "ieeeAddress": "0x54ef4410004a1102",
+      "lqi": 224,
+      "isOn": true,
+      "pinned": true,
+      "powerWatts": 42,
+      "todayKwh": 0.92,
+      "lastUpdated": "2026-11-27T21:13:39.298Z"
+    },
+    {
+      "id": "dev_mutfak_su_sensor",
+      "name": "Lavabo Su Kaçak Sensörü",
+      "roomId": "mutfak",
+      "category": "sensors",
+      "manufacturer": "Aqara",
+      "model": "Water Leak SJCGQ11LM",
+      "ieeeAddress": "0x00158d000511a209",
+      "lqi": 212,
+      "battery": 94,
+      "isOn": true,
+      "pinned": false,
+      "leakDetected": false,
+      "powerWatts": 0,
+      "todayKwh": 0,
+      "lastUpdated": "2026-11-27T21:13:39.298Z"
+    },
+    {
+      "id": "dev_yatak_abajur",
+      "name": "Yatak Odası Başucu Lambası",
+      "roomId": "yatak_odasi",
+      "category": "lighting",
+      "manufacturer": "Philips Hue",
+      "model": "White Ambiance E27",
+      "ieeeAddress": "0x0017880108f23412",
+      "lqi": 221,
+      "isOn": false,
+      "pinned": false,
+      "brightness": 35,
+      "colorTemp": 2700,
+      "powerWatts": 0,
+      "todayKwh": 0.14,
+      "lastUpdated": "2026-11-27T21:13:39.298Z"
+    },
+    {
+      "id": "dev_yatak_termostat",
+      "name": "Yatak Odası Radyatör Vanası",
+      "roomId": "yatak_odasi",
+      "category": "climate",
+      "manufacturer": "Danfoss",
+      "model": "Ally Zigbee TRV",
+      "ieeeAddress": "0x14b457fffe8190c2",
+      "lqi": 218,
+      "battery": 82,
+      "isOn": true,
+      "pinned": false,
+      "currentTemp": 20.8,
+      "targetTemp": 20.5,
+      "humidity": 44,
+      "hvacMode": "auto",
+      "powerWatts": 95,
+      "todayKwh": 1.68,
+      "lastUpdated": "2026-11-27T21:13:39.298Z"
+    },
+    {
+      "id": "dev_yatak_panjur",
+      "name": "Yatak Odası Akıllı Panjur",
+      "roomId": "yatak_odasi",
+      "category": "covers",
+      "manufacturer": "Zemismart",
+      "model": "ZM25TQ Zigbee",
+      "ieeeAddress": "0xa4c1389012f04481",
+      "lqi": 208,
+      "isOn": true,
+      "pinned": false,
+      "position": 100,
+      "powerWatts": 0,
+      "todayKwh": 0.03,
+      "lastUpdated": "2026-11-27T21:13:39.298Z"
+    },
+    {
+      "id": "dev_calisma_lamba",
+      "name": "Çalışma Masası Işığı",
+      "roomId": "calisma_odasi",
+      "category": "lighting",
+      "manufacturer": "Philips Hue",
+      "model": "Play Light Bar",
+      "ieeeAddress": "0x001788010992ab01",
+      "lqi": 240,
+      "isOn": true,
+      "pinned": false,
+      "brightness": 85,
+      "colorTemp": 4800,
+      "powerWatts": 14,
+      "todayKwh": 0.36,
+      "lastUpdated": "2026-11-27T21:13:39.298Z"
+    },
+    {
+      "id": "dev_calisma_priz",
+      "name": "Çalışma İstasyonu Prizi",
+      "roomId": "calisma_odasi",
+      "category": "power",
+      "manufacturer": "Sonoff",
+      "model": "S26R2ZB Enerji Ölçerli",
+      "ieeeAddress": "0x00124b0024c9e771",
+      "lqi": 237,
+      "isOn": true,
+      "pinned": false,
+      "powerWatts": 68,
+      "todayKwh": 1.12,
+      "lastUpdated": "2026-11-27T21:13:39.298Z"
+    },
+    {
+      "id": "dev_calisma_hava",
+      "name": "Çalışma Odası İklim Sensörü",
+      "roomId": "calisma_odasi",
+      "category": "sensors",
+      "manufacturer": "Aqara",
+      "model": "TVOC & Hava Kalitesi",
+      "ieeeAddress": "0x54ef44100021094e",
+      "lqi": 231,
+      "battery": 79,
+      "isOn": true,
+      "pinned": false,
+      "temperature": 21.9,
+      "humidity": 43,
+      "pm25": 12,
+      "illuminanceLux": 340,
+      "powerWatts": 0,
+      "todayKwh": 0,
+      "lastUpdated": "2026-11-27T21:13:39.298Z"
+    },
+    {
+      "id": "dev_banyo_havlu",
+      "name": "Banyo Havlupan Termostatı",
+      "roomId": "banyo",
+      "category": "climate",
+      "manufacturer": "Bosch Smart Home",
+      "model": "BTH-RA Zigbee",
+      "ieeeAddress": "0x00158d0007c12204",
+      "lqi": 204,
+      "battery": 91,
+      "isOn": true,
+      "pinned": false,
+      "currentTemp": 24,
+      "targetTemp": 24,
+      "humidity": 62,
+      "hvacMode": "heat",
+      "powerWatts": 75,
+      "todayKwh": 0.89,
+      "lastUpdated": "2026-11-27T21:13:39.298Z"
+    },
+    {
+      "id": "dev_antre_kilit",
+      "name": "Dış Kapı Akıllı Kilidi",
+      "roomId": "antre",
+      "category": "security",
+      "manufacturer": "Aqara",
+      "model": "Smart Lock U200 Zigbee",
+      "ieeeAddress": "0x54ef441000a87123",
+      "lqi": 249,
+      "battery": 84,
+      "isOn": true,
+      "pinned": true,
+      "locked": true,
+      "contactOpen": false,
+      "powerWatts": 0,
+      "todayKwh": 0.01,
+      "lastUpdated": "2026-11-27T21:13:39.298Z"
+    },
+    {
+      "id": "dev_antre_alarm",
+      "name": "KORA Güvenlik Hub & Siren",
+      "roomId": "antre",
+      "category": "security",
+      "manufacturer": "Sonoff",
+      "model": "ZBBridge-P Güvenlik",
+      "ieeeAddress": "0x00124b0025a10099",
+      "lqi": 255,
+      "isOn": true,
+      "pinned": true,
+      "alarmState": "disarmed",
+      "motionDetected": false,
+      "powerWatts": 3,
+      "todayKwh": 0.07,
+      "lastUpdated": "2026-11-27T21:13:39.298Z"
+    },
+    {
+      "id": "dev_antre_isik",
+      "name": "Antre Koridor Aydınlatması",
+      "roomId": "antre",
+      "category": "lighting",
+      "manufacturer": "Tuya Zigbee",
+      "model": "TS0012 Çift Röle",
+      "ieeeAddress": "0xa4c1380119ef2240",
+      "lqi": 244,
+      "isOn": false,
+      "pinned": false,
+      "brightness": 70,
+      "colorTemp": 3500,
+      "powerWatts": 0,
+      "todayKwh": 0.12,
+      "lastUpdated": "2026-11-27T21:13:39.298Z"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "scn_eve_gelis",
+      "name": "Eve Geliş",
+      "description": "Antre ve salon ışıklarını açar, alarmı kapatır, iklimi 22.5°C yapar.",
+      "iconName": "home",
+      "lastRun": "Dün 18:42",
+      "actions": [
+        {
+          "deviceId": "dev_antre_alarm",
+          "patch": {
+            "alarmState": "disarmed",
+            "isOn": true
+          }
+        },
+        {
+          "deviceId": "dev_antre_isik",
+          "patch": {
+            "isOn": true,
+            "brightness": 80,
+            "colorTemp": 3500
+          }
+        },
+        {
+          "deviceId": "dev_salon_tavan",
+          "patch": {
+            "isOn": true,
+            "brightness": 80,
+            "colorTemp": 3400
+          }
+        },
+        {
+          "deviceId": "dev_salon_perde",
+          "patch": {
+            "position": 90,
+            "isOn": true
+          }
+        },
+        {
+          "deviceId": "dev_salon_termostat",
+          "patch": {
+            "isOn": true,
+            "hvacMode": "heat",
+            "targetTemp": 22.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "scn_sinema",
+      "name": "Sinema Modu",
+      "description": "Tavanı kapatır, ambiyans LED’i %20 sıcak tona alır, perdeleri kapatır.",
+      "iconName": "film",
+      "lastRun": "21:13",
+      "actions": [
+        {
+          "deviceId": "dev_salon_tavan",
+          "patch": {
+            "isOn": false
+          }
+        },
+        {
+          "deviceId": "dev_salon_ambi",
+          "patch": {
+            "isOn": true,
+            "brightness": 20,
+            "colorTemp": 2700
+          }
+        },
+        {
+          "deviceId": "dev_salon_perde",
+          "patch": {
+            "position": 0,
+            "isOn": false
+          }
+        },
+        {
+          "deviceId": "dev_salon_tv_priz",
+          "patch": {
+            "isOn": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "scn_gece",
+      "name": "Gece & Uyku",
+      "description": "Tüm ışıkları kapatır, kapıyı kilitler, alarmı Evde moduna alır.",
+      "iconName": "moon",
+      "lastRun": "Dün 23:30",
+      "actions": [
+        {
+          "deviceId": "dev_salon_tavan",
+          "patch": {
+            "isOn": false
+          }
+        },
+        {
+          "deviceId": "dev_salon_ambi",
+          "patch": {
+            "isOn": false
+          }
+        },
+        {
+          "deviceId": "dev_mutfak_spot",
+          "patch": {
+            "isOn": false
+          }
+        },
+        {
+          "deviceId": "dev_calisma_lamba",
+          "patch": {
+            "isOn": false
+          }
+        },
+        {
+          "deviceId": "dev_antre_isik",
+          "patch": {
+            "isOn": false
+          }
+        },
+        {
+          "deviceId": "dev_yatak_abajur",
+          "patch": {
+            "isOn": true,
+            "brightness": 15,
+            "colorTemp": 2700
+          }
+        },
+        {
+          "deviceId": "dev_yatak_panjur",
+          "patch": {
+            "position": 0
+          }
+        },
+        {
+          "deviceId": "dev_yatak_termostat",
+          "patch": {
+            "targetTemp": 20,
+            "hvacMode": "auto"
+          }
+        },
+        {
+          "deviceId": "dev_antre_kilit",
+          "patch": {
+            "locked": true
+          }
+        },
+        {
+          "deviceId": "dev_antre_alarm",
+          "patch": {
+            "alarmState": "home"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scn_cikis",
+      "name": "Evden Çıkış",
+      "description": "Tüm ışık ve prizleri kapatır, kapıyı kilitler, alarmı Dışarıda kurar.",
+      "iconName": "shield",
+      "lastRun": "Bugün 08:45",
+      "actions": [
+        {
+          "deviceId": "dev_salon_tavan",
+          "patch": {
+            "isOn": false
+          }
+        },
+        {
+          "deviceId": "dev_salon_ambi",
+          "patch": {
+            "isOn": false
+          }
+        },
+        {
+          "deviceId": "dev_mutfak_spot",
+          "patch": {
+            "isOn": false
+          }
+        },
+        {
+          "deviceId": "dev_mutfak_priz",
+          "patch": {
+            "isOn": false
+          }
+        },
+        {
+          "deviceId": "dev_salon_tv_priz",
+          "patch": {
+            "isOn": false
+          }
+        },
+        {
+          "deviceId": "dev_calisma_lamba",
+          "patch": {
+            "isOn": false
+          }
+        },
+        {
+          "deviceId": "dev_antre_isik",
+          "patch": {
+            "isOn": false
+          }
+        },
+        {
+          "deviceId": "dev_salon_termostat",
+          "patch": {
+            "targetTemp": 19,
+            "hvacMode": "auto"
+          }
+        },
+        {
+          "deviceId": "dev_antre_kilit",
+          "patch": {
+            "locked": true
+          }
+        },
+        {
+          "deviceId": "dev_antre_alarm",
+          "patch": {
+            "alarmState": "away"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scn_tasarruf",
+      "name": "Enerji Tasarrufu",
+      "description": "Isıtmayı 19.5°C eko sınıra indirir, ışıkları %50 verimli seviyeye çeker.",
+      "iconName": "leaf",
+      "lastRun": "3 gün önce",
+      "actions": [
+        {
+          "deviceId": "dev_salon_tavan",
+          "patch": {
+            "brightness": 50
+          }
+        },
+        {
+          "deviceId": "dev_calisma_lamba",
+          "patch": {
+            "brightness": 55
+          }
+        },
+        {
+          "deviceId": "dev_salon_termostat",
+          "patch": {
+            "targetTemp": 19.5,
+            "hvacMode": "auto"
+          }
+        },
+        {
+          "deviceId": "dev_yatak_termostat",
+          "patch": {
+            "targetTemp": 19,
+            "hvacMode": "auto"
+          }
+        },
+        {
+          "deviceId": "dev_mutfak_priz",
+          "patch": {
+            "isOn": false
+          }
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_1795814020171_s0qa",
+      "timestamp": "2026-11-27T21:13:40.171Z",
+      "deviceName": "Sinema Modu",
+      "roomName": "Tüm Ev",
+      "actionText": "4 Zigbee cihazına tek dokunuşla uygulandı",
+      "source": "Sesli AI",
+      "latencyMs": 11
+    },
+    {
+      "id": "evt_1",
+      "timestamp": "2026-11-27T21:05:39.299Z",
+      "deviceId": "dev_salon_tavan",
+      "deviceName": "Salon Ana Aydınlatma",
+      "roomName": "Salon",
+      "actionText": "Parlaklık %78 · 3200K olarak ayarlandı",
+      "source": "Kullanıcı",
+      "latencyMs": 6
+    },
+    {
+      "id": "evt_2",
+      "timestamp": "2026-11-27T20:47:39.299Z",
+      "deviceId": "dev_antre_kilit",
+      "deviceName": "Dış Kapı Akıllı Kilidi",
+      "roomName": "Antre & Giriş",
+      "actionText": "Güvenli kilit devreye alındı",
+      "source": "Otomasyon",
+      "latencyMs": 9
+    },
+    {
+      "id": "evt_3",
+      "timestamp": "2026-11-27T20:21:39.299Z",
+      "deviceId": "dev_salon_termostat",
+      "deviceName": "Salon Termostatik Vana",
+      "roomName": "Salon",
+      "actionText": "Hedef sıcaklık 22.5 °C olarak güncellendi",
+      "source": "Sesli AI",
+      "latencyMs": 14
+    },
+    {
+      "id": "evt_4",
+      "timestamp": "2026-11-27T18:53:39.299Z",
+      "deviceName": "Evden Çıkış",
+      "roomName": "Tüm Ev",
+      "actionText": "Senaryo 10 Zigbee cihazına uygulandı",
+      "source": "Senaryo",
+      "latencyMs": 18
+    }
+  ],
+  "layout": {
+    "widgetOrder": [
+      "summary",
+      "scenarios",
+      "quick_access",
+      "activity"
+    ],
+    "hiddenWidgets": [],
+    "compactMode": false
+  },
+  "lanConfig": {
+    "gatewayIp": "192.168.1.45",
+    "haPort": 8123,
+    "zigbee2MqttPort": 8080,
+    "zigbeeChannel": 25,
+    "panId": "0x1A62",
+    "localOfflineOnly": false,
+    "pinEnabled": false,
+    "pinCode": "1234",
+    "tlsLocalCert": true
+  },
+  "activeScenarioId": "scn_sinema"
+}
